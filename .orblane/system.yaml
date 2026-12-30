@@ -1,0 +1,9 @@
+apiVersion: orblane.dev/v1
+kind: system
+id: system:brightwave-shop
+name: Brightwave Shop
+owner: group:platform
+attributes:
+  domain: commerce
+  lifecycle: production
+  tier: "1"
